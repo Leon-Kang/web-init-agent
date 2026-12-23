@@ -1,0 +1,5 @@
+# web-init-agent
+
+Project rules live in AGENTS.md (shared with Codex); keep one source.
+
+@AGENTS.md
